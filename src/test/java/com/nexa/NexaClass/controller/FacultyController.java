@@ -22,13 +22,10 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/faculty")
 public class FacultyController {
-
     @Autowired
     private OTPService otpService;
-
     @Autowired
     private FacultyService facultyService;
-
     @Autowired
     private JwtUtil jwtUtil;
 
@@ -41,7 +38,6 @@ public class FacultyController {
         if (facultyService.emailExists(request.getEmail())) {
             return ResponseEntity.badRequest().body("Faculty already registered.");
         }
-
         otpService.generateAndSendOTP(request.getEmail());
         otpService.storePendingFaculty(request);
         return ResponseEntity.ok("OTP sent to faculty email.");
