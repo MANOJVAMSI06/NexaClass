@@ -12,6 +12,7 @@ public class Student {
 
     private String email;
     private String password;
+<<<<<<< HEAD
     private String username;    // KEEP this
     private String rollNo;      // KEEP this (camelCase for roll_no)
     private String branch;
@@ -22,6 +23,8 @@ public class Student {
 
 
 
+=======
+>>>>>>> 3f93e256edf7541b429a7440d42d341523e62fc2
     // Getters and Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

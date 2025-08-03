@@ -27,9 +27,13 @@ public class SecurityConfig {
             .anyRequest().authenticated()
             .and()
             .sessionManagement().sessionCreationPolicy(SessionCreationPolicy.STATELESS);
+<<<<<<< HEAD
 
         http.addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
 
+=======
+        http.addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
+>>>>>>> 3f93e256edf7541b429a7440d42d341523e62fc2
         return http.build();
     }
 }

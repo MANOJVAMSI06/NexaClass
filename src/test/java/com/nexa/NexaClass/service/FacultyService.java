@@ -39,12 +39,10 @@ public class FacultyService {
 
     public boolean validateLogin(String email, String rawPassword) {
         Faculty faculty = facultyRepository.findByEmail(email);
-
         if (faculty == null) {
             System.out.println("Faculty not found for email: " + email);
             return false;
         }
-
         System.out.println("Encoded password in DB: " + faculty.getPassword());
         System.out.println("Password match: " + encoder.matches(rawPassword, faculty.getPassword()));
         
