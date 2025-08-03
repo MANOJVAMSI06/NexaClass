@@ -17,5 +17,5 @@ public class Faculty {
 
     private String password;
 
-    private boolean otpVerified; // ✅ You forgot this earlier
+    private boolean otpVerified; 
 }

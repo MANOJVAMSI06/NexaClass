@@ -51,7 +51,7 @@ public class StudentService {
 
         Student student = new Student();
         student.setEmail(request.getEmail());
-        student.setUsername(request.getName());
+        student.setUserName(request.getUsername());
         student.setRollNo(request.getRollNo());
         student.setPassword(passwordEncoder.encode(request.getPassword()));
         student.setBranch(request.getBranch());

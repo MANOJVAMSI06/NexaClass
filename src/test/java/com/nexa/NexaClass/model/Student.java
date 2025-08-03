@@ -3,26 +3,31 @@ package com.nexa.NexaClass.model;
 import jakarta.persistence.*;
 
 @Entity
+@Table(name = "student")
 public class Student {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String username;
-    private String rollNo;
     private String email;
-    private String branch;
-    private String year;
-    private String section;
     private String password;
+    private String username;    // KEEP this
+    private String rollNo;      // KEEP this (camelCase for roll_no)
+    private String branch;
+    private String section;
+    private String year;
+
+     // Getters and Setters
+
+
 
     // Getters and Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
-    public String getUsername() { return username; }
-    public void setUsername(String username) { this.username = username; }
+    public String getUserName() { return username; }
+    public void setUserName(String name) { this.username = name; }
 
     public String getRollNo() { return rollNo; }
     public void setRollNo(String rollNo) { this.rollNo = rollNo; }
